@@ -1,0 +1,384 @@
+
+.seller-orders-page {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 40px 24px 70px;
+  color: #30271f;
+}
+
+.seller-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.seller-orders-eyebrow {
+  color: #a4774d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.seller-orders-header h1 {
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.seller-orders-header p {
+  margin: 0;
+  color: #82776c;
+}
+
+.seller-orders-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.seller-refresh-btn,
+.seller-back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 1px solid #d9c9b8;
+  border-radius: 7px;
+  background: #fff;
+  color: #49382a;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.seller-orders-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.seller-order-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #eee5dc;
+  border-radius: 10px;
+}
+
+.seller-order-summary-card > svg {
+  color: #a4774d;
+  font-size: 25px;
+}
+
+.seller-order-summary-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.seller-order-summary-card span {
+  color: #82776c;
+  font-size: 13px;
+}
+
+.seller-order-summary-card strong {
+  font-size: 23px;
+}
+
+.seller-order-card {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #eee5dc;
+  border-radius: 12px;
+}
+
+.seller-order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee5dc;
+}
+
+.seller-order-card-header span {
+  color: #958779;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.seller-order-card-header h2 {
+  margin: 5px 0 0;
+  font-size: 21px;
+}
+
+.seller-order-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #82776c;
+  font-size: 13px;
+}
+
+.seller-order-customer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  padding: 22px 0;
+  border-bottom: 1px solid #eee5dc;
+}
+
+.seller-order-customer > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.seller-order-customer > div > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #a4774d;
+}
+
+.seller-order-customer span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.seller-order-customer strong {
+  font-size: 13px;
+}
+
+.seller-order-customer small {
+  color: #82776c;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.seller-order-address {
+  grid-column: 1 / -1;
+}
+
+.seller-order-items {
+  padding-top: 8px;
+}
+
+.seller-order-item {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 100px 190px;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0eae4;
+}
+
+.seller-order-item:last-child {
+  border-bottom: none;
+}
+
+.seller-order-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.seller-order-product img,
+.seller-order-image-placeholder {
+  width: 85px;
+  height: 85px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #f4eee8;
+}
+
+.seller-order-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a4774d;
+  font-size: 26px;
+}
+
+.seller-order-product h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.seller-order-product p {
+  margin: 3px 0;
+  color: #82776c;
+  font-size: 12px;
+}
+
+.seller-order-product span {
+  display: block;
+  margin-top: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.seller-order-item-price {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.seller-order-status-control {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.seller-order-status-control label {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.seller-order-status-control select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #d9c9b8;
+  border-radius: 6px;
+  background: #fff;
+  color: #30271f;
+}
+
+.seller-order-status-control button {
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #8b6242;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seller-order-status-control button:disabled {
+  background: #c9b9aa;
+  cursor: not-allowed;
+}
+
+.seller-orders-loading,
+.seller-orders-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  gap: 12px;
+  text-align: center;
+}
+
+.seller-orders-empty > svg {
+  color: #a4774d;
+  font-size: 42px;
+}
+
+.seller-orders-empty h2 {
+  margin: 0;
+}
+
+.seller-orders-empty p,
+.seller-orders-loading p {
+  color: #82776c;
+}
+
+.seller-orders-error,
+.seller-orders-success {
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.seller-orders-error {
+  background: #fff0ee;
+  color: #a12d22;
+}
+
+.seller-orders-success {
+  background: #edf8ef;
+  color: #286b37;
+}
+
+@media (max-width: 850px) {
+  .seller-orders-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .seller-order-item {
+    grid-template-columns: 1fr 100px;
+  }
+
+  .seller-order-status-control {
+    grid-column: 1 / -1;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .seller-orders-page {
+    padding: 25px 14px 50px;
+  }
+
+  .seller-orders-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .seller-orders-header h1 {
+    font-size: 26px;
+  }
+
+  .seller-orders-summary {
+    gap: 10px;
+  }
+
+  .seller-order-summary-card {
+    padding: 14px;
+  }
+
+  .seller-order-card {
+    padding: 16px;
+  }
+
+  .seller-order-customer {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .seller-order-address {
+    grid-column: auto;
+  }
+
+  .seller-order-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .seller-order-item {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .seller-order-status-control {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .seller-order-product img,
+  .seller-order-image-placeholder {
+    width: 72px;
+    height: 72px;
+  }
+}

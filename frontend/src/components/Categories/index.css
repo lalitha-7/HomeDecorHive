@@ -1,0 +1,153 @@
+
+.categories-section {
+  padding: 90px 4%;
+  background-color: #f8f5f0;
+}
+
+.categories-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.categories-heading span {
+  color: #a77b59;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.categories-heading h2 {
+  color: #49372b;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.categories-heading p {
+  color: #82766c;
+  font-size: 14px;
+}
+
+.categories-grid {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: 260px 260px;
+  gap: 20px;
+}
+
+.category-card {
+  grid-column: span 2;
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.category-card-1,
+.category-card-2 {
+  grid-column: span 3;
+}
+
+.category-card-3,
+.category-card-4,
+.category-card-5 {
+  grid-column: span 2;
+}
+
+.category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.08);
+}
+
+.category-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(30, 22, 17, 0.78),
+    rgba(30, 22, 17, 0.02) 75%
+  );
+}
+
+.category-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 25px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+.category-card-overlay p {
+  font-size: 12px;
+  color: #e9ded0;
+  margin-bottom: 7px;
+}
+
+.category-card-overlay h3 {
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.category-arrow {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover .category-arrow {
+  background-color: #ffffff;
+  color: #49372b;
+}
+
+@media (max-width: 800px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 230px);
+  }
+
+  .category-card-1,
+  .category-card-2,
+  .category-card-3,
+  .category-card-4,
+  .category-card-5 {
+    grid-column: span 1;
+  }
+
+  .category-card-5 {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 500px) {
+  .categories-section {
+    padding: 65px 5%;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, 230px);
+  }
+
+  .category-card-5 {
+    grid-column: span 1;
+  }
+}

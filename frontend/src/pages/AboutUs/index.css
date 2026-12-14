@@ -1,0 +1,348 @@
+
+.about-page {
+  color: #30271f;
+  overflow: hidden;
+}
+
+.about-hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 24px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(35, 27, 20, 0.48), rgba(35, 27, 20, 0.48)),
+    url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600') center/cover;
+  animation: aboutHeroZoom 1.2s ease-out both;
+  transition: background-position 0.6s ease;
+}
+
+.about-hero:hover {
+  background-position: center 55%;
+}
+
+.about-hero-content {
+  max-width: 750px;
+  color: white;
+  animation: aboutHeroText 1s ease both;
+}
+
+.about-hero-content span,
+.about-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #b18a64;
+}
+
+.about-hero-content span {
+  color: #f0d7bb;
+}
+
+.about-hero h1 {
+  margin: 20px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  line-height: 1.2;
+  transition: letter-spacing 0.4s ease;
+}
+
+.about-hero h1:hover {
+  letter-spacing: 1px;
+}
+
+.about-hero p {
+  max-width: 620px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #f4eee8;
+}
+
+.about-story {
+  max-width: 1200px;
+  margin: auto;
+  padding: 90px 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-story-image {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s ease, filter 0.5s ease;
+}
+
+.about-story-image:hover img {
+  transform: scale(1.07);
+  filter: brightness(1.05);
+}
+
+.about-story-content h2,
+.about-section-heading h2,
+.about-philosophy h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  margin: 14px 0 20px;
+}
+
+.about-story-content h2 {
+  transition: color 0.3s ease;
+}
+
+.about-story-content h2:hover {
+  color: #a4774d;
+}
+
+.about-story-content p,
+.about-section-heading p,
+.about-category-card p,
+.about-value-card p,
+.about-philosophy p {
+  color: #776b60;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-categories {
+  padding: 80px 25px;
+  background: #faf7f3;
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.about-section-heading p {
+  margin-top: -8px;
+}
+
+.about-category-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.about-category-card {
+  overflow: hidden;
+  background: white;
+  border-radius: 9px;
+  box-shadow: 0 4px 15px rgba(73, 55, 43, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(73, 55, 43, 0.15);
+}
+
+.about-category-image {
+  overflow: hidden;
+}
+
+.about-category-card img {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.about-category-card:hover img {
+  transform: scale(1.1);
+}
+
+.about-category-card > div:last-child {
+  padding: 20px;
+}
+
+.about-category-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  margin: 0 0 8px;
+  transition: color 0.3s ease;
+}
+
+.about-category-card:hover h3 {
+  color: #a4774d;
+}
+
+.about-values {
+  max-width: 1250px;
+  margin: auto;
+  padding: 85px 25px;
+}
+
+.about-value-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.about-value-card {
+  padding: 28px 22px;
+  text-align: center;
+  border: 1px solid #eee5dc;
+  border-radius: 9px;
+  background: white;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(73, 55, 43, 0.1);
+  border-color: #c9a987;
+}
+
+.about-value-card > div {
+  color: #a4774d;
+  font-size: 32px;
+  transition: transform 0.4s ease;
+}
+
+.about-value-card:hover > div {
+  transform: scale(1.2) rotate(-6deg);
+}
+
+.about-value-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+}
+
+.about-philosophy {
+  padding: 75px 24px;
+  text-align: center;
+  background: #f1e9df;
+  transition: background-color 0.4s ease;
+}
+
+.about-philosophy:hover {
+  background: #eae0d3;
+}
+
+.about-philosophy > svg {
+  color: #a4774d;
+  font-size: 34px;
+  transition: transform 0.5s ease;
+}
+
+.about-philosophy:hover > svg {
+  transform: rotate(20deg) scale(1.15);
+}
+
+.about-philosophy h2 {
+  margin-bottom: 15px;
+}
+
+.about-philosophy p {
+  max-width: 700px;
+  margin: auto;
+}
+
+.about-philosophy .about-philosophy-bottom-icon {
+  margin-top: 20px;
+}
+
+.about-reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.about-reveal.about-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes aboutHeroZoom {
+  from {
+    background-size: 110%;
+  }
+  to {
+    background-size: cover;
+  }
+}
+
+@keyframes aboutHeroText {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .about-category-grid,
+  .about-value-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-story {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-hero {
+    min-height: 360px;
+  }
+
+  .about-hero h1 {
+    font-size: 35px;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    padding: 55px 20px;
+  }
+
+  .about-story-image img {
+    height: 300px;
+  }
+
+  .about-story-content h2,
+  .about-section-heading h2,
+  .about-philosophy h2 {
+    font-size: 28px;
+  }
+
+  .about-category-grid,
+  .about-value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-category-card img {
+    height: 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page *,
+  .about-page *::before,
+  .about-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .about-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
