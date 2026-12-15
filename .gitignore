@@ -74,3 +74,6 @@ __pycache__/
 
 # Node modules
 node_modules/
+# Database export
+backend/data.json
+backend/db_backup.sqlite3
