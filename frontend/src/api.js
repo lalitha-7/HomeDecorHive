@@ -2,8 +2,11 @@
 import Cookies from 'js-cookie';
 
 export const BASE_URL = import.meta.env.VITE_API_BASE_URL;
+console.log("BASE URL:", BASE_URL);
 
 export const apiUrl = (path) => `${BASE_URL}${path}`;
+
+
 
 export const getAccessToken = () => Cookies.get('access_token');
 
