@@ -18,9 +18,6 @@ if not SECRET_KEY:
 
 DEBUG = os.getenv("DEBUG", "False").lower() == "true"
 
-if not DEBUG and not os.getenv("DATABASE_URL"):
-    raise ValueError("DATABASE_URL must be configured in production")
-
 ALLOWED_HOSTS = [
     host.strip()
     for host in os.getenv(
@@ -89,7 +86,10 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 # Database
 
-DATABASE_URL = os.getenv("DATABASE_URL")
+DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
+
+if not DEBUG and not DATABASE_URL:
+    raise ValueError("DATABASE_URL must be configured in production")
 
 if DATABASE_URL:
     DATABASES = {
